@@ -1,36 +1,23 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## MYPOKEMONS
 
-## Getting Started
+La aplicación cumple con los siguientes requisitos:
 
-First, run the development server:
+1.  **Página Principal**: Muestra una cuadrícula responsiva con las tarjetas de los primeros 25 Pokémones. Cada tarjeta contiene la imagen y el nombre del Pokémon.
+2.  **Página de Detalle**: Al hacer clic en una tarjeta, el usuario es redirigido a una página de detalle única para ese Pokémon. Esta página muestra información más completa, como sus tipos, estadísticas base, altura y peso.
+3.  **Rutas Dinámicas**: Se utiliza el sistema de enrutamiento dinámico de Next.js (`/pokemon/[id]`) para generar una página por cada Pokémon.
+4.  **Consumo de API**: Todos los datos de los Pokémones se obtienen de la PokeAPI, una API pública y gratuita.
+5.  **Diseño Responsivo**: La interfaz se adapta a diferentes tamaños de pantalla, utilizando breakpoints para dispositivos pequeños (`sm`) y grandes (`lg`) con Tailwind CSS.
+6.  **Tema Oscuro**: La interfaz está diseñada con un tema oscuro para una mejor experiencia visual.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Tecnologías Utilizadas
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+*   **Framework**: Next.js (con App Router)
+*   **Lenguaje**: TypeScript
+*   **Estilos**: Tailwind CSS
+*   **API**: PokeAPI 
+*   **Fuentes**: Geist Sans y Geist Mono
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Despliegue
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+*   **URL del Proyecto en Vercel**: `[https://mypokemons-one.vercel.app/]`
